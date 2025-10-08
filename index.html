@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f0f1f">
+  <title>Musika Video Downloader</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">⚡ Musika Video Downloader</h1>
+    <p class="subtitle">Tempel URL dari TikTok, Instagram, atau Facebook</p>
+
+    <div class="input-box">
+      <input id="url" type="text" placeholder="Paste URL di sini..." />
+      <button onclick="downloadVideo()">Download</button>
+    </div>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
